@@ -1,0 +1,106 @@
+.rising-stars {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 24px;
+}
+
+.rising-stars-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.rising-stars-icon {
+  margin-top: 2px;
+}
+
+.rising-stars-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #ff8c42;
+  margin-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+
+.rising-stars-subtitle {
+  font-size: 12px;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+.rising-stars-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rising-star-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.rising-star-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.rising-star-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rising-star-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.rising-star-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 2px;
+  line-height: 1.2;
+}
+
+.rising-star-velocity {
+  font-size: 12px;
+  color: #6b7280;
+  line-height: 1.2;
+}
+
+.rising-star-arrow {
+  flex-shrink: 0;
+}
+
+.nominate-section {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.nominate-btn {
+  width: 100%;
+  background: none;
+  border: 1px solid #e5e7eb;
+  color: #6b7280;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nominate-btn:hover {
+  border-color: #ff8c42;
+  color: #ff8c42;
+}
